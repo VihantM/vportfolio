@@ -1,0 +1,52 @@
+body{
+    margin: 0;
+}
+.navbar {
+    width: 100%;
+    height: 40px;
+    background-color:beige;
+    position: sticky;
+    top: 0;
+
+    display: flex;
+    /* CHANGE THIS: 'space-between' pushes items to the far left and far right */
+    justify-content: space-between;
+    align-items: center;
+
+    /* ADD THIS: Padding on both sides so text isn't touching the screen edges */
+    padding: 0 40px;
+    box-sizing: border-box;
+    /* Ensures padding doesn't break the layout */
+    margin-bottom: 20px;
+}
+
+/* Style the container that holds your links to keep them spaced out */
+.navbar div:last-child {
+    display: flex;
+    gap: 20px;
+    /* This keeps the links spaced out from each other */
+}
+
+.navbar a{
+    text-decoration: none;
+    color: black
+}
+
+
+.details-boxes{
+    background-color:antiquewhite;
+    width: 80%;
+    height: 90%;
+    box-shadow: 0 0 20px rgb(220, 137, 137);
+    border-radius: 10px;
+    margin: 20px auto;
+    padding: 30px;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
